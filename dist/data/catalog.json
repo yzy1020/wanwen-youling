@@ -1,0 +1,13 @@
+{
+  "cultures": [
+    {"id":"miao","label":"苗族风格","sourceUrl":"https://www.ihchina.cn/news_1_details/25006.html"},
+    {"id":"dong","label":"侗族风格","sourceUrl":"https://www.ihchina.cn/project_details/18369"}
+  ],
+  "colors": [
+    {"id":"indigo","label":"靛蓝","hex":"#255574"},
+    {"id":"vermillion","label":"朱红","hex":"#ac4938"},
+    {"id":"gold","label":"金黄","hex":"#c5a24c"},
+    {"id":"ink","label":"深色","hex":"#282726"},
+    {"id":"ivory","label":"浅白","hex":"#e9dfc9"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "image-assembly",
+  "viewBox": [0, 0, 1000, 700],
+  "imageCenter": [500, 290],
+  "imageBounds": {"width": 480, "height": 450},
+  "snapTolerance": 40,
+  "rotationTolerance": 8,
+  "layouts": {
+    "four-panels": {"columns": 2, "rows": 2, "connectorDepth": 0.09},
+    "six-vertical-panels": {"columns": 2, "rows": 3, "connectorDepth": 0.09},
+    "six-horizontal-panels": {"columns": 3, "rows": 2, "connectorDepth": 0.09},
+    "eight-bands": {"columns": 2, "rows": 4, "connectorDepth": 0.09},
+    "nine-panels": {"columns": 3, "rows": 3, "connectorDepth": 0.09}
+  },
+  "trayAnchors": [[140,130],[860,130],[140,350],[860,350],[140,555],[860,555],[330,605],[500,605],[670,605]]
+}

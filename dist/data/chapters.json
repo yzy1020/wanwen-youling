@@ -1,0 +1,23 @@
+[
+  {
+    "id": "huangping",
+    "name": "黄平织绣观察室",
+    "tag": "黔东南 · 苗族织绣线索",
+    "description": "从织绣构图、节庆服饰和材料线索切入，比较不同图片中的色彩与边饰。",
+    "coverPatternId": "original-huangping-embroidery"
+  },
+  {
+    "id": "danzhai",
+    "name": "丹寨蜡染观察室",
+    "tag": "黔东南 · 蓝白蜡染",
+    "description": "观察蓝白留色、自然题材和画面流动感，认识点蜡与浸染的基本过程。",
+    "coverPatternId": "original-danzhai-batik"
+  },
+  {
+    "id": "sanjiang",
+    "name": "三江侗锦观察室",
+    "tag": "广西三江 · 侗锦织造",
+    "description": "沿着重复的色带和几何单元，认识侗锦经纬交织的视觉节奏。",
+    "coverPatternId": "original-sanjiang-dong-brocade"
+  }
+]

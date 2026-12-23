@@ -1,0 +1,54 @@
+{
+  "miao-embroidery": {
+    "cultureGroup": "miao",
+    "title": "苗族织绣的风格线索",
+    "intro": "苗绣并不是单一图案或一种针法。公开的非遗资料介绍了平绣、挑花、贴花等多种做法。地区和作品之间差异很大，观察时可以先比较色线、边饰和画面组织。",
+    "notes": [
+      {"title": "针法有别", "text": "平绣、挑花、贴花是不同的制作方法。阅读工艺资料时，可以比较针法、色线与织物表面的关系。"},
+      {"title": "看构图", "text": "观察边框是否重复、主图是否对称、色线如何在深色底面上形成层次。"},
+      {"title": "看地区差异", "text": "苗族织绣在不同社区呈现不同材料和风格。比较作品的用色、边饰与布局，感受不同地区的视觉特点。"}
+    ],
+    "sourceName": "中国非物质文化遗产网《苗绣：指尖上的传承》",
+    "sourceUrl": "https://www.ihchina.cn/news_1_details/25006.html",
+    "sourceCategory": "craft"
+  },
+  "miao-batik": {
+    "cultureGroup": "miao",
+    "title": "丹寨苗族蜡染的风格线索",
+    "intro": "中国非遗网将丹寨列为苗族蜡染技艺的申报地区，介绍了点蜡、画蜡与靛蓝浸染等工序。其项目资料指出，丹寨的作品常见以自然纹为主的大花构图。",
+    "notes": [
+      {"title": "留白来自防染", "text": "蜡防染是在布上点蜡或画蜡，再浸染和脱蜡。蓝白关系是工艺过程的结果。"},
+      {"title": "自然题材", "text": "非遗资料介绍丹寨作品偏好自然纹与大花。观察花朵、枝叶与鸟形之间的大小关系和疏密变化。"},
+      {"title": "线条与留白", "text": "比较花鸟轮廓、弧线与蓝白色块，观察线条的走向和留白如何组织画面。"}
+    ],
+    "sourceName": "中国非物质文化遗产网《苗族蜡染技艺》",
+    "sourceUrl": "https://www.ihchina.cn/project_details/14300.html",
+    "sourceCategory": "craft"
+  },
+  "dong-brocade": {
+    "cultureGroup": "dong",
+    "title": "侗锦织造的风格线索",
+    "intro": "中国非遗网的侗锦专题介绍彩锦和素锦两类，指出广西三江也是侗锦的重要产地之一。织锦由经纬线组织成图，观察时可留意纵向带状布局、重复的几何单元和色线节奏。",
+    "notes": [
+      {"title": "彩锦与素锦", "text": "侗锦资料区分彩锦和素锦。比较色线搭配与明暗关系，观察图案单元的排列。"},
+      {"title": "经纬节奏", "text": "织锦图案依托经纬交织。连续边带与重复单元常形成节奏感，可以逐段比较。"},
+      {"title": "地方差异", "text": "三江、黎平、通道都有侗锦实践。阅读各地资料，比较织物用途、色彩与图案组织。"}
+    ],
+    "sourceName": "中国非物质文化遗产网《侗锦，一朵演绎传统文化的奇葩》",
+    "sourceUrl": "https://www.ihchina.cn/project_details/18369",
+    "sourceCategory": "craft"
+  },
+  "skirt-observation": {
+    "cultureGroup": "miao",
+    "title": "从儿童节庆裙观察织物",
+    "intro": "摄影者在来源页将这件节庆裙标注为贵州黄平苗族、20 世纪，说明其材料和工艺包含棉、靛蓝、蜡防染与刺绣。图像可见深色褶裥、蓝白纹饰和红色边饰，形成层次丰富的服饰结构。",
+    "notes": [
+      {"title": "褶裥", "text": "大片深色褶裥构成裙身结构；它与裙摆上重复的装饰带不同。"},
+      {"title": "蓝白纹饰", "text": "照片两侧可见蓝白纹饰。比较两侧纹饰的排列和蓝白色块的关系。"},
+      {"title": "红色边饰", "text": "裙摆可见红色装饰和连续排列。观察重复单元如何沿裙摆展开，与深色褶裥相互呼应。"}
+    ],
+    "sourceName": "Hiart 发布的 Honolulu Museum of Art 11138.1 照片说明",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Child%27s_festival_skirt,_Miao_people,_Honolulu_Museum_of_Art_11138.1.JPG",
+    "sourceCategory": "object"
+  }
+}

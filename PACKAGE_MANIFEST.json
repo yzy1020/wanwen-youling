@@ -1,0 +1,230 @@
+{
+  "project": "万纹有灵——民族纹样数字探索馆",
+  "scope": "项目源代码及离线启动文件",
+  "createdAt": "2026-10-13T21:40:07.758351+08:00",
+  "sourceRevision": "800818eb735546a86320ec2fbab0173634430dc1",
+  "sourceUnmodified": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2063,
+      "sha256": "99dc07ccc37415d9e617761f292ee6bf6ad8b660b9b53eb9059640d9f999ddff"
+    },
+    {
+      "path": "dist/app.js",
+      "bytes": 60998,
+      "sha256": "1db9b1a88da119084a5ec4e51d21a498aced8d7ec95aad81adafd755400f94ab"
+    },
+    {
+      "path": "dist/assets/fonts/font-records.json",
+      "bytes": 974,
+      "sha256": "398f48557954c2bd5419a084b4af13334892d8c4f99b8b9ec3d83ff2399f07ac"
+    },
+    {
+      "path": "dist/assets/fonts/noto-sans-sc-ui.woff",
+      "bytes": 193548,
+      "sha256": "6cae196555397422ff9665c17905950b18ffa3efd2bf9362f035e99c707d647f"
+    },
+    {
+      "path": "dist/assets/fonts/noto-serif-sc-ui.woff",
+      "bytes": 252320,
+      "sha256": "dec63506a161e14888d55a2c217930ba54cf560f57efca8711edb4a8f474f596"
+    },
+    {
+      "path": "dist/assets/fonts/notosanssc-OFL.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "dist/assets/fonts/notoserifsc-OFL.txt",
+      "bytes": 4350,
+      "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+    },
+    {
+      "path": "dist/assets/miao-jacket.webp",
+      "bytes": 155536,
+      "sha256": "c74bd65db8ce2eea19d71898479c8622822962ba52a8d7143d96f76504713354"
+    },
+    {
+      "path": "dist/assets/miao-skirt-detail.webp",
+      "bytes": 63490,
+      "sha256": "9fe623be19bd0c16818035f894f422130070b1def8c5bd0b3e47ca5453e52cb0"
+    },
+    {
+      "path": "dist/assets/miao-skirt.webp",
+      "bytes": 254338,
+      "sha256": "eda80ae6a0c3cf544eacdbfa82f5476c9f42db01e8e5e8007eb34b54a43bf6ea"
+    },
+    {
+      "path": "dist/assets/museum-gallery.webp",
+      "bytes": 88650,
+      "sha256": "a457d54ada309ea7eaf35bb88e7a928d4207394f20e2a8d0a6f2828dfe8fc66f"
+    },
+    {
+      "path": "dist/assets/original-danzhai-batik.webp",
+      "bytes": 278672,
+      "sha256": "bdfe6e7a2a0f174c5472ced815d02975edcfb499dc927acf20bfd721b51cd0b9"
+    },
+    {
+      "path": "dist/assets/original-huangping-carrier.webp",
+      "bytes": 224614,
+      "sha256": "ec26eead38f9255cdbb4c2fc0cc6e814c16fa78aba6da75cc04a91eacff4a103"
+    },
+    {
+      "path": "dist/assets/original-huangping-embroidery.webp",
+      "bytes": 667274,
+      "sha256": "2bae2bd066d4ef573e037e2eed33de6a52eb49823d32f0fb7650f9eb130e65ce"
+    },
+    {
+      "path": "dist/assets/original-sanjiang-dong-brocade.webp",
+      "bytes": 214632,
+      "sha256": "3123c119032a4ca33bcbf0adbb0d9bf3abc4ce21655b971ec234400decd77231"
+    },
+    {
+      "path": "dist/data/catalog.json",
+      "bytes": 515,
+      "sha256": "a6f1786fea90e27ded1896c8e2d87576103ee9429b819758bacb1630a8ed7d35"
+    },
+    {
+      "path": "dist/data/challenge.json",
+      "bytes": 686,
+      "sha256": "91012c8e7da75c1913d98c920a7efc6e40ae0dc0c5c485263c83f7b96bf89056"
+    },
+    {
+      "path": "dist/data/chapters.json",
+      "bytes": 831,
+      "sha256": "aaffb83b35b2042acac183cd1b44cac1de2780a6a6a78497ed390dfc13b62b77"
+    },
+    {
+      "path": "dist/data/levels.json",
+      "bytes": 2358,
+      "sha256": "8c8ca7aca5488d32897b43ab68408fb42b5b7958fa0124554771058e14a3edbf"
+    },
+    {
+      "path": "dist/data/patterns.json",
+      "bytes": 11700,
+      "sha256": "b267b2fa171830cd660ce7ec62df227fb20a41034afd67de95ace5513f151e51"
+    },
+    {
+      "path": "dist/data/styles.json",
+      "bytes": 4053,
+      "sha256": "6656648334fce2ea26e1c6907cff6dfd8538f71091efbababbc6a4b1e011eb29"
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 828,
+      "sha256": "de35dc5fae3267e41996deb8244a871ff725f57c0189d1a4d0fdf3bdbf9460ff"
+    },
+    {
+      "path": "dist/puzzle-geometry.mjs",
+      "bytes": 2575,
+      "sha256": "19d58dc2504f5d82e4d9979d4f87eb18eb60e5c5248911d978a09c5a8a79ad0c"
+    },
+    {
+      "path": "dist/styles.css",
+      "bytes": 47393,
+      "sha256": "a17200d001322a13fa4d5635323d75ee8f6c8683763ddd9b8c3f43e8961264c2"
+    },
+    {
+      "path": "offline/common.ps1",
+      "bytes": 1702,
+      "sha256": "919295bfec8fe9e121f8fac95c5095de6c5ff0077cd3d084b6c3ae0478db4486"
+    },
+    {
+      "path": "offline/server.ps1",
+      "bytes": 6899,
+      "sha256": "79dcd39e055fb7774194839a8a573d026d2dc2f5c62190a7d695a2e7f5ddcc5a"
+    },
+    {
+      "path": "offline/start.ps1",
+      "bytes": 1756,
+      "sha256": "1b71779b0617e207d0aa05875cb9a5bdd5362189c86687ac64659610f6ab5b98"
+    },
+    {
+      "path": "offline/stop.ps1",
+      "bytes": 555,
+      "sha256": "006cc567ffde89324179105646933a01a9c7609879b6c2fbff36283f2cfe3e00"
+    },
+    {
+      "path": "public/assets/art/huangping-embroidery-user-original.png",
+      "bytes": 3713037,
+      "sha256": "7fc22d1d4c4a57c4c18dcd4140ffdc179dd456c7e76dc7734a7caffe89a4fc86"
+    },
+    {
+      "path": "public/assets/art/museum-gallery-source.png",
+      "bytes": 1844175,
+      "sha256": "b7ec906cf3e2fac25a53b7a0a38b877fb749583447c0533f484b86804d5a0996"
+    },
+    {
+      "path": "public/assets/art/user-three-panel-original.png",
+      "bytes": 3466643,
+      "sha256": "ed68d46dc0902e020997d90c623c855c07dfb76e1e480aa207374927221a0853"
+    },
+    {
+      "path": "public/assets/patterns/miao-apron-source.jpg",
+      "bytes": 717584,
+      "sha256": "b0f3d3d564f539a4fc974ee555cdf0797e5ba7c95e380af9ea4592d28d1da7c1"
+    },
+    {
+      "path": "public/assets/patterns/miao-embroidery-source.jpg",
+      "bytes": 551421,
+      "sha256": "0e578b36eba75a3abfadf71719c7a072f5ba81c1303eeb8cae003096071a9d87"
+    },
+    {
+      "path": "public/assets/patterns/miao-jacket-source.jpg",
+      "bytes": 206624,
+      "sha256": "1eeffd9e3da68b62b9aa5ba598c209cbe70cbdd872b4de0ec5fa69c71561c035"
+    },
+    {
+      "path": "public/assets/patterns/miao-skirt-detail-crop.jpg",
+      "bytes": 100049,
+      "sha256": "3da5f3bc7215b8c47a9b5587db7844b3b63fe25b7c996748b4948d3794bde336"
+    },
+    {
+      "path": "public/assets/patterns/miao-skirt-source.jpg",
+      "bytes": 313123,
+      "sha256": "9e0cb151eb9a8513aae0eea1d337517fb7b679d706e189c2bf6ee5d24c236fb6"
+    },
+    {
+      "path": "scripts/prepare-fonts.py",
+      "bytes": 2508,
+      "sha256": "ef11d10b6e59990c1cecd8730605181f7a06e6a8e426db969b30306d3c7cae0e"
+    },
+    {
+      "path": "scripts/validate-content.mjs",
+      "bytes": 9309,
+      "sha256": "7e3d656708924dd77cbe4b1be8405bb5f9bdd00e040e2f82d03247debacd7ddf"
+    },
+    {
+      "path": "scripts/verify-offline.py",
+      "bytes": 3830,
+      "sha256": "98bdc71cfadcded0e1a6a2c5b878ded234bdc1d12072d91e30bb0b686c4d2ca4"
+    },
+    {
+      "path": "停止离线服务.cmd",
+      "bytes": 135,
+      "sha256": "a0052822963cb467098d40f6c2751eaf53cba13de5e729bf018d6cb9471a02dc"
+    },
+    {
+      "path": "启动离线版.cmd",
+      "bytes": 136,
+      "sha256": "b6b73c1855590acf3580348eb6907982dbc723d054f8911ebc9d4e7c918854cd"
+    },
+    {
+      "path": "离线运行说明.txt",
+      "bytes": 2060,
+      "sha256": "a784f274d944fd71e42ce0a7117687dd7175f8e66a8126f50139328c46e06d09"
+    }
+  ],
+  "excluded": [
+    "视频及视频工程",
+    "截图",
+    "PPT",
+    "申报与答辩文档",
+    "研究材料",
+    "账号配置",
+    "Git记录",
+    "缓存",
+    "历史发布包"
+  ]
+}
